@@ -88,6 +88,7 @@ Follow Obsidian-compatible Markdown syntax.
 ### Publishing Requirements
 
 - Use meaningful titles, tags, and properties where appropriate.
+- Include the `learning-notes` tag on every note.
 - Save notes only to the user-approved Obsidian Vault location.
 - Preserve existing notes and their content.
 - Allow the user to review and revise generated articles before publishing.

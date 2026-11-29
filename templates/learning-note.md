@@ -2,15 +2,21 @@
 title: "{{title}}"
 date: YYYY-MM-DD
 tags:
+  - learning-notes
   - {{category}}
   - {{technology}}
 ---
 
 # {{title}}
 
-## Overview
+## TL;DR
 
-Briefly explain what this note covers and what the reader will learn.
+Summarize the main points of this note so a reader can grasp the essentials
+without reading the whole article. Use a short bullet list when there are
+several distinct takeaways.
+
+- {{key point}}
+- {{key point}}
 
 ## Background
 
@@ -45,6 +51,12 @@ Remove this section if it is not relevant to the topic.
 ## Key Takeaways
 
 Summarize the most important things to remember.
+
+## References
+
+- [Title](https://example.com) — what it covers / why it is relevant
+
+Remove this section if there are no external references.
 
 ## Related Notes
 

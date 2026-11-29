@@ -172,6 +172,8 @@ Also:
 
 Link directly to useful sources where possible.
 
+Record these sources in the note's `## References` section.
+
 Do not add references merely to make an article look authoritative.
 
 ## 9. Active Recall

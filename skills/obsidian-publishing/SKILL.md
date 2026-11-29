@@ -22,18 +22,18 @@ It ensures that learning notes follow Obsidian-compatible Markdown conventions, 
 ### Learning Notes Directory
 
 ```text
-Knowledge/
+Learning Notes/
 ```
 
-All learning notes must be saved inside the `Knowledge/` directory under the configured Vault.
+All learning notes must be saved inside the `Learning Notes/` directory under the configured Vault.
 
 The resulting path should follow this structure:
 
 ```text
 ~/Documents/ObsidianVault/
-└── Knowledge/
-    ├── Redis Token Bucket Rate Limiting.md
-    └── Node.js Event Loop.md
+└── Learning Notes/
+    ├── Note Title.md
+    └── Another Note.md
 ```
 
 Do not save learning notes outside this directory unless the user explicitly requests a different location.
@@ -83,6 +83,7 @@ Use the following format:
 title: "Redis Token Bucket Rate Limiting"
 date: 2026-11-27
 tags:
+  - learning-notes
   - redis
   - rate-limiting
   - algorithm
@@ -93,7 +94,7 @@ Frontmatter requirements:
 
 - `title`: A clear and descriptive article title.
 - `date`: The date the note is published, using `YYYY-MM-DD`.
-- `tags`: Relevant tags that help organize and discover notes.
+- `tags`: Relevant tags that help organize and discover notes. Every learning note must include the `learning-notes` tag.
 
 Use existing tag conventions when available. Avoid creating unnecessary or duplicate tags.
 
@@ -122,6 +123,7 @@ Frontmatter:
 title: "Redis Token Bucket Rate Limiting"
 date: 2026-11-27
 tags:
+  - learning-notes
   - redis
   - rate-limiting
 ---
